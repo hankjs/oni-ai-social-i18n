@@ -4,12 +4,20 @@
 from __future__ import annotations
 
 import hashlib
+import importlib.util
 import json
 import re
 import unicodedata
 from collections import defaultdict
 from pathlib import Path
 from typing import Any, Iterable
+
+# local_files also loads this file directly under an alias. Resolve the adjacent
+# family module without changing sys.path or reusing another checkout's dlc.
+_dlc_spec = importlib.util.spec_from_file_location(
+    "_author_dlc", Path(__file__).with_name("dlc.py"))
+_dlc = importlib.util.module_from_spec(_dlc_spec)
+_dlc_spec.loader.exec_module(_dlc)
 
 SCHEMA_VERSION = 2
 FORMAT_ITEM_RE = re.compile(r"(?<!\{)\{([A-Za-z_][A-Za-z0-9_]*|\d+)(?:\s*,\s*[-+]?\d+)?(?:\s*:[^{}]*)?\}(?!\})")
@@ -340,6 +348,8 @@ def _schema_routes(root: Path) -> list[tuple[Path, str, str | None]]:
             routes += [(path, "chronicle-locale", locale) for path in sorted_paths(locale_dir / "chronicle", "*.json")]
             stability = locale_dir / "stability" / "chronicle.json"
             if stability.is_file(): routes.append((stability, "chronicle-stability", locale))
+    routes += [(path, "dlc-locale", normalize_locale(path.relative_to(locales_root).parts[0]))
+               for path in _dlc.source_paths(root)]
     return routes
 
 
@@ -796,6 +806,9 @@ def _validate_provenance(root: Path, locales: list[str], errors: list[str]) -> N
 
 def authoring_report(root: Path) -> tuple[list[str], list[str]]:
     errors = validate_schema_files(root); warnings: list[str] = []
+    # DLC is an optional, independently reviewed pack family. Its validation
+    # does not add units to the legacy locale completeness or fallback gates.
+    errors.extend(_dlc.validate_dlc(root, schema_validator=validate_json_schema))
     try:
         _validate_manifest(root, errors)
         locales = sorted(_locale_specs(root))
@@ -1111,6 +1124,20 @@ def export_dist(root: Path) -> dict[str, bytes]:
                      "fallbackLocale": manifest["fallbackLocale"], "locales": locale_manifests}
     dist_manifest["topicCoverage"] = {locale: value["readyTopics"]
                                       for locale, value in sorted(resolved.items())}
+    dlc_packs = []
+    for relative, source, text in _dlc.reviewed_exports(root, schema_validator=validate_json_schema):
+        pack = source["content"]["pack"]
+        files[relative] = text.encode("utf-8")
+        dlc_packs.append({"locale": source["locale"], "path": relative,
+                          "packId": pack["id"], "version": pack["version"],
+                          "packFormat": pack["packFormat"],
+                          "contractVersion": pack["requires"]["contractVersion"],
+                          "contractRevision": source["contractRevision"],
+                          "hash": _sha(text)})
+    # Omit the optional field when no DLC is approved, preserving every legacy
+    # export byte, including the root manifest and its snapshot hash.
+    if dlc_packs:
+        dist_manifest["dlcPacks"] = dlc_packs
     dist_manifest["snapshotHash"] = _sha(canonical_json(dist_manifest))
     files["manifest.json"] = runtime_dumps(dist_manifest).encode()
     return dict(sorted(files.items()))

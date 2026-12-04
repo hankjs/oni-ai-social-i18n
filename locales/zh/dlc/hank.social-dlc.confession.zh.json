@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 2,
+  "locale": "zh",
+  "status": "reviewed",
+  "approved": true,
+  "exportable": true,
+  "contractRevision": 1,
+  "content": {
+    "pack": {
+      "packFormat": 2,
+      "id": "hank.social-dlc.confession.zh",
+      "version": "1.0.0",
+      "title": {
+        "default": "告白与婉拒",
+        "zh": "告白与婉拒"
+      },
+      "requires": {
+        "contractVersion": 2
+      }
+    },
+    "documents": [
+      {
+        "request": "dlc/expression",
+        "locale": "zh",
+        "expression": {
+          "schema": "social-dlc-v4",
+          "situation": "S07",
+          "beat": "open",
+          "partition": {
+            "axis": "occasion",
+            "cells": [
+              {
+                "id": "confession",
+                "values": [
+                  "confession"
+                ]
+              },
+              {
+                "id": "best_friends",
+                "values": [
+                  "best_friends"
+                ]
+              },
+              {
+                "id": "partnership",
+                "values": [
+                  "partnership"
+                ]
+              }
+            ],
+            "values": [
+              "confession",
+              "best_friends",
+              "partnership"
+            ]
+          }
+        },
+        "candidates": [
+          {
+            "id": "c8.s07.open.confession.1",
+            "fallback": true,
+            "weight": 1,
+            "expression": {
+              "cell": "confession",
+              "slot": "S07.open.confession",
+              "kind": "fallback",
+              "truth": "C",
+              "named": "b",
+              "tune": "affection",
+              "requiredFacts": [],
+              "evidence": [],
+              "communicates": []
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "{b}，我喜欢你。你愿意跟我交往吗？"
+              }
+            ],
+            "tones": {
+              "impatient": "我喜欢你。想和你交往。",
+              "slow": "{b}，那个……我喜欢你，想和你交往。",
+              "loud": "{b}，我很喜欢你。我想和你做恋人。",
+              "cold": "我想和你交往。你怎么想？",
+              "witty": "{b}，我琢磨来琢磨去，还是想和你约会。",
+              "literary": "我倾心于你，想问你可愿与我相恋。"
+            }
+          },
+          {
+            "id": "c8.s07.open.best_friends.1",
+            "fallback": true,
+            "weight": 1,
+            "expression": {
+              "cell": "best_friends",
+              "slot": "S07.open.best_friends",
+              "kind": "fallback",
+              "truth": "C",
+              "named": "b",
+              "tune": "care",
+              "requiredFacts": [],
+              "evidence": [],
+              "communicates": []
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "{b}，你是我最要好的朋友。想当面说一回。"
+              }
+            ],
+            "tones": {
+              "impatient": "{b}，咱们是最好的朋友。真好。",
+              "slow": "{b}，我想慢慢说……你是我最好的朋友。",
+              "loud": "{b}，你是我最好的朋友。这句我想说清楚。",
+              "cold": "你是我的挚友，{b}。我一直记着这份交情。",
+              "witty": "交心两个字说着简单。你就是我的挚友。",
+              "literary": "你是我的知交，能有此谊实属有幸。"
+            }
+          },
+          {
+            "id": "c8.s07.open.partnership.1",
+            "fallback": true,
+            "weight": 1,
+            "expression": {
+              "cell": "partnership",
+              "slot": "S07.open.partnership",
+              "kind": "fallback",
+              "truth": "C",
+              "named": "b",
+              "tune": "affection",
+              "requiredFacts": [],
+              "evidence": [],
+              "communicates": []
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "{b}，你愿意跟我结为伴侣吗？"
+              }
+            ],
+            "tones": {
+              "impatient": "我想结伴。愿意和我一起吗？",
+              "slow": "{b}，我想了好一阵……你愿意做我的伴侣吗？",
+              "loud": "我想和你结为伴侣。{b}，我是真心的。",
+              "cold": "我希望与你结伴。想听听你的意思。",
+              "witty": "这句我想得够久了。{b}，愿意跟我结伴吗？",
+              "literary": "{b}，我想与你结为伴侣。你可有此意？"
+            }
+          }
+        ]
+      },
+      {
+        "request": "dlc/expression",
+        "locale": "zh",
+        "expression": {
+          "schema": "social-dlc-v4",
+          "situation": "S07",
+          "beat": "accept",
+          "partition": {
+            "axis": "occasion",
+            "cells": [
+              {
+                "id": "confession",
+                "values": [
+                  "confession"
+                ]
+              },
+              {
+                "id": "best_friends",
+                "values": [
+                  "best_friends"
+                ]
+              },
+              {
+                "id": "partnership",
+                "values": [
+                  "partnership"
+                ]
+              }
+            ],
+            "values": [
+              "confession",
+              "best_friends",
+              "partnership"
+            ]
+          }
+        },
+        "candidates": [
+          {
+            "id": "c8.s07.accept.confession.1",
+            "fallback": true,
+            "weight": 1,
+            "expression": {
+              "cell": "confession",
+              "slot": "S07.accept.confession",
+              "kind": "fallback",
+              "truth": "C",
+              "named": "b",
+              "tune": "affection",
+              "requiredFacts": [],
+              "evidence": [],
+              "communicates": []
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "我也喜欢你。我们交往吧。"
+              }
+            ],
+            "tones": {
+              "impatient": "我也喜欢你。愿意和你交往。",
+              "slow": "其实我呀……也一直想和你交往。",
+              "loud": "{b}，我也很喜欢你。我们交往吧。",
+              "cold": "我也想和你交往。",
+              "witty": "你把我的话说了。我也想跟你约会。",
+              "literary": "心意相通，我愿与你相恋。"
+            }
+          },
+          {
+            "id": "c8.s07.accept.best_friends.1",
+            "fallback": true,
+            "weight": 1,
+            "expression": {
+              "cell": "best_friends",
+              "slot": "S07.accept.best_friends",
+              "kind": "fallback",
+              "truth": "C",
+              "named": "b",
+              "tune": "care",
+              "requiredFacts": [],
+              "evidence": [],
+              "communicates": []
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "你也是我最好的朋友，{b}。"
+              }
+            ],
+            "tones": {
+              "impatient": "你也是。是我挚友。",
+              "slow": "嗯……在我心里呀，你也是我最好的朋友。",
+              "loud": "{b}，我也是这么想的。挚友，咱俩都是。",
+              "cold": "我也认你是挚友。",
+              "witty": "这次咱俩倒不用商量。你也是我的挚友。",
+              "literary": "我也视你为知交，幸得此谊。"
+            }
+          },
+          {
+            "id": "c8.s07.accept.partnership.1",
+            "fallback": true,
+            "weight": 1,
+            "expression": {
+              "cell": "partnership",
+              "slot": "S07.accept.partnership",
+              "kind": "fallback",
+              "truth": "C",
+              "named": "b",
+              "tune": "affection",
+              "requiredFacts": [],
+              "evidence": [],
+              "communicates": []
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "愿意。我也想和你做伴侣。"
+              }
+            ],
+            "tones": {
+              "impatient": "好。我愿意结伴。",
+              "slow": "我也想过呀……我愿意和你结为伴侣。",
+              "loud": "{b}，我愿意。很愿意和你结为伴侣。",
+              "cold": "我愿和你结为伴侣。",
+              "witty": "说到一处去了。我也正想跟你结伴。",
+              "literary": "愿与你共度长日，结为伴侣。"
+            }
+          }
+        ]
+      },
+      {
+        "request": "dlc/expression",
+        "locale": "zh",
+        "expression": {
+          "schema": "social-dlc-v4",
+          "situation": "S07",
+          "beat": "decline",
+          "partition": {
+            "axis": "occasion",
+            "cells": [
+              {
+                "id": "confession",
+                "values": [
+                  "confession"
+                ]
+              },
+              {
+                "id": "partnership",
+                "values": [
+                  "partnership"
+                ]
+              }
+            ],
+            "values": [
+              "confession",
+              "partnership"
+            ]
+          }
+        },
+        "candidates": [
+          {
+            "id": "c8.s07.decline.confession.1",
+            "fallback": true,
+            "weight": 1,
+            "expression": {
+              "cell": "confession",
+              "slot": "S07.decline.confession",
+              "kind": "fallback",
+              "truth": "C",
+              "named": "b",
+              "tune": "affection",
+              "requiredFacts": [],
+              "evidence": [],
+              "communicates": []
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "谢谢你告诉我。我不想交往。"
+              }
+            ],
+            "tones": {
+              "impatient": "我听到了。我不想交往。",
+              "slow": "那个……我不想和你交往。",
+              "loud": "你说的话我认真听了。我不愿做恋人。",
+              "cold": "我不想成为你的恋人。",
+              "witty": "这话值得我直说。我并不想往恋人那一步走。",
+              "literary": "谢你坦陈心意。我无意与你相恋。"
+            }
+          },
+          {
+            "id": "c8.s07.decline.partnership.1",
+            "fallback": true,
+            "weight": 1,
+            "expression": {
+              "cell": "partnership",
+              "slot": "S07.decline.partnership",
+              "kind": "fallback",
+              "truth": "C",
+              "named": "b",
+              "tune": "affection",
+              "requiredFacts": [],
+              "evidence": [],
+              "communicates": []
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "{b}，我愿和你做恋人，但我无意结伴。"
+              }
+            ],
+            "tones": {
+              "impatient": "听清了。我不愿结伴。",
+              "slow": "我明白你的意思呀……可我不愿结为伴侣。",
+              "loud": "结伴是大事。我认认真真地说，我不愿意。",
+              "cold": "我不同意结为伴侣。",
+              "witty": "想来想去，这句还是得说清楚。我不愿结伴。",
+              "literary": "你心意我已知晓，我无意与你结伴。"
+            }
+          }
+        ]
+      },
+      {
+        "request": "dlc/expression",
+        "locale": "zh",
+        "expression": {
+          "schema": "social-dlc-v4",
+          "situation": "S07",
+          "beat": "after_decline",
+          "partition": {
+            "axis": "occasion",
+            "cells": [
+              {
+                "id": "confession",
+                "values": [
+                  "confession"
+                ]
+              },
+              {
+                "id": "partnership",
+                "values": [
+                  "partnership"
+                ]
+              }
+            ],
+            "values": [
+              "confession",
+              "partnership"
+            ]
+          }
+        },
+        "candidates": [
+          {
+            "id": "c8.s07.after_decline.confession.1",
+            "fallback": true,
+            "weight": 1,
+            "expression": {
+              "cell": "confession",
+              "slot": "S07.after_decline.confession",
+              "kind": "fallback",
+              "truth": "C",
+              "named": "b",
+              "tune": "affection",
+              "requiredFacts": [],
+              "evidence": [],
+              "communicates": []
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "我听明白了。谢谢你说实话。"
+              }
+            ],
+            "tones": {
+              "impatient": "知道了。我尊重你的意思。",
+              "slow": "嗯……我知道你的意思了。",
+              "loud": "我听清楚了。就到这儿。",
+              "cold": "我明白了。谢谢你直说。",
+              "witty": "话说开了就好。你的意思，我听进去了。",
+              "literary": "你意已明，我自当尊重。"
+            }
+          },
+          {
+            "id": "c8.s07.after_decline.partnership.1",
+            "fallback": true,
+            "weight": 1,
+            "expression": {
+              "cell": "partnership",
+              "slot": "S07.after_decline.partnership",
+              "kind": "fallback",
+              "truth": "C",
+              "named": "b",
+              "tune": "affection",
+              "requiredFacts": [],
+              "evidence": [],
+              "communicates": []
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "我听明白了。结伴这事就说到这里。"
+              }
+            ],
+            "tones": {
+              "impatient": "我明白。结伴这事就说到这儿。",
+              "slow": "嗯……我明白你不想结伴。",
+              "loud": "我听见了。我会尊重你的决定。",
+              "cold": "明白。你的回答我收到了。",
+              "witty": "这下心里有数了。我尊重你的决定。",
+              "literary": "心意已听明白，此事止于此言。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

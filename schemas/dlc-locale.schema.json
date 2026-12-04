@@ -1,0 +1,1840 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "oni-social-dlc-locale-v2",
+  "$comment": "Independent DLC family, contractRevision 1. Raw content follows v2-pack/V2PackReader.cs and ExpressionPackReader.cs; registered beats and optional rival grade tiers are pinned below.",
+  "x-dlc-beats": {
+    "dlc/expression:S00/open": {
+      "axis": "stage",
+      "cells": [
+        [
+          "new",
+          "acquainted"
+        ],
+        [
+          "friend",
+          "best_friend",
+          "crush"
+        ],
+        [
+          "lover",
+          "partner"
+        ]
+      ]
+    },
+    "dlc/expression:S01/open": {
+      "axis": "stage",
+      "cells": [
+        [
+          "friend"
+        ],
+        [
+          "best_friend"
+        ],
+        [
+          "crush"
+        ],
+        [
+          "lover"
+        ],
+        [
+          "partner"
+        ]
+      ]
+    },
+    "dlc/expression:S02/open": {
+      "axis": "stage",
+      "cells": [
+        [
+          "acquainted"
+        ],
+        [
+          "friend",
+          "best_friend",
+          "crush"
+        ]
+      ]
+    },
+    "dlc/expression:S07/open": {
+      "axis": "occasion",
+      "cells": [
+        [
+          "confession"
+        ],
+        [
+          "best_friends"
+        ],
+        [
+          "partnership"
+        ]
+      ]
+    },
+    "dlc/expression:S07/accept": {
+      "axis": "occasion",
+      "cells": [
+        [
+          "confession"
+        ],
+        [
+          "best_friends"
+        ],
+        [
+          "partnership"
+        ]
+      ]
+    },
+    "dlc/expression:S07/decline": {
+      "axis": "occasion",
+      "cells": [
+        [
+          "confession"
+        ],
+        [
+          "partnership"
+        ]
+      ]
+    },
+    "dlc/expression:S07/after_decline": {
+      "axis": "occasion",
+      "cells": [
+        [
+          "confession"
+        ],
+        [
+          "partnership"
+        ]
+      ]
+    },
+    "dlc/expression:S23/same_work": {
+      "axis": "stage",
+      "cells": [
+        [
+          "new",
+          "acquainted"
+        ],
+        [
+          "friend",
+          "best_friend",
+          "crush"
+        ],
+        [
+          "lover",
+          "partner"
+        ]
+      ]
+    },
+    "dlc/expression:S23/different_work": {
+      "axis": "stage",
+      "cells": [
+        [
+          "new",
+          "acquainted"
+        ],
+        [
+          "friend",
+          "best_friend",
+          "crush"
+        ],
+        [
+          "lover",
+          "partner"
+        ]
+      ]
+    },
+    "dlc/expression:S23/passing": {
+      "axis": "stage",
+      "cells": [
+        [
+          "new",
+          "acquainted"
+        ],
+        [
+          "friend",
+          "best_friend"
+        ],
+        [
+          "crush"
+        ],
+        [
+          "lover",
+          "partner"
+        ]
+      ]
+    },
+    "dlc/reply:reply/unfamiliar": {
+      "axis": "tune",
+      "cells": [
+        [
+          "chat"
+        ],
+        [
+          "invite"
+        ],
+        [
+          "tease"
+        ]
+      ]
+    },
+    "dlc/reply:reply/unfamiliar.topic": {
+      "axis": "topic",
+      "cells": [
+        [
+          "foodie"
+        ],
+        [
+          "anxious"
+        ],
+        [
+          "gossip"
+        ],
+        [
+          "literal"
+        ],
+        [
+          "sentimental"
+        ],
+        [
+          "irritable"
+        ]
+      ]
+    },
+    "dlc/reply:reply/friend": {
+      "axis": "tune",
+      "cells": [
+        [
+          "chat"
+        ],
+        [
+          "invite"
+        ],
+        [
+          "tease"
+        ]
+      ]
+    },
+    "dlc/reply:reply/friend.topic": {
+      "axis": "topic",
+      "cells": [
+        [
+          "foodie"
+        ],
+        [
+          "anxious"
+        ],
+        [
+          "gossip"
+        ],
+        [
+          "literal"
+        ],
+        [
+          "sentimental"
+        ],
+        [
+          "irritable"
+        ]
+      ]
+    },
+    "dlc/reply:reply/lover": {
+      "axis": "tune",
+      "cells": [
+        [
+          "chat"
+        ],
+        [
+          "affection"
+        ]
+      ]
+    },
+    "dlc/reply:reply/lover.topic": {
+      "axis": "topic",
+      "cells": [
+        [
+          "foodie"
+        ],
+        [
+          "anxious"
+        ],
+        [
+          "gossip"
+        ],
+        [
+          "literal"
+        ],
+        [
+          "sentimental"
+        ],
+        [
+          "irritable"
+        ]
+      ]
+    },
+    "dlc/reply:reply/unfamiliar.direct": {
+      "axis": "tune",
+      "cells": [
+        [
+          "care"
+        ],
+        [
+          "complain"
+        ],
+        [
+          "thank"
+        ],
+        [
+          "remember"
+        ]
+      ]
+    },
+    "dlc/reply:reply/friend.direct": {
+      "axis": "tune",
+      "cells": [
+        [
+          "care"
+        ],
+        [
+          "complain"
+        ],
+        [
+          "thank"
+        ],
+        [
+          "remember"
+        ]
+      ]
+    },
+    "dlc/reply:reply/lover.direct": {
+      "axis": "tune",
+      "cells": [
+        [
+          "care"
+        ],
+        [
+          "complain"
+        ],
+        [
+          "thank"
+        ],
+        [
+          "remember"
+        ],
+        [
+          "tease"
+        ],
+        [
+          "invite"
+        ]
+      ]
+    },
+    "dlc/reply:reply/prior": {
+      "axis": "occasion",
+      "cells": [
+        [
+          "food_stock"
+        ],
+        [
+          "food_portion"
+        ],
+        [
+          "food_named"
+        ],
+        [
+          "food_same"
+        ],
+        [
+          "food_taste"
+        ],
+        [
+          "shared_work"
+        ],
+        [
+          "neutral"
+        ]
+      ]
+    },
+    "dlc/bystander.reply:reply/friend.bystander": {
+      "axis": "tune",
+      "cells": [
+        [
+          "tease"
+        ],
+        [
+          "care"
+        ],
+        [
+          "invite"
+        ],
+        [
+          "complain"
+        ],
+        [
+          "thank"
+        ],
+        [
+          "remember"
+        ],
+        [
+          "chat"
+        ]
+      ]
+    },
+    "dlc/bystander.reply:reply/lover.bystander": {
+      "axis": "tune",
+      "cells": [
+        [
+          "tease"
+        ],
+        [
+          "care"
+        ],
+        [
+          "invite"
+        ],
+        [
+          "complain"
+        ],
+        [
+          "thank"
+        ],
+        [
+          "remember"
+        ],
+        [
+          "chat"
+        ],
+        [
+          "affection"
+        ]
+      ]
+    },
+    "dlc/topic:topic/meal": {
+      "axis": "topic",
+      "cells": [
+        [
+          "foodie"
+        ],
+        [
+          "anxious"
+        ],
+        [
+          "gossip"
+        ],
+        [
+          "literal"
+        ],
+        [
+          "sentimental"
+        ],
+        [
+          "irritable"
+        ]
+      ]
+    },
+    "dlc/topic:topic/work": {
+      "axis": "topic",
+      "cells": [
+        [
+          "foodie"
+        ],
+        [
+          "anxious"
+        ],
+        [
+          "gossip"
+        ],
+        [
+          "literal"
+        ],
+        [
+          "sentimental"
+        ],
+        [
+          "irritable"
+        ]
+      ]
+    },
+    "dlc/topic:topic/leisure": {
+      "axis": "topic",
+      "cells": [
+        [
+          "foodie"
+        ],
+        [
+          "anxious"
+        ],
+        [
+          "gossip"
+        ],
+        [
+          "literal"
+        ],
+        [
+          "sentimental"
+        ],
+        [
+          "irritable"
+        ]
+      ]
+    },
+    "dlc/topic:topic/passing": {
+      "axis": "topic",
+      "cells": [
+        [
+          "foodie"
+        ],
+        [
+          "anxious"
+        ],
+        [
+          "gossip"
+        ],
+        [
+          "literal"
+        ],
+        [
+          "sentimental"
+        ],
+        [
+          "irritable"
+        ]
+      ]
+    },
+    "dlc/rival.reply:reply/rival.tease": {
+      "axis": "attribute",
+      "cells": [
+        [
+          "rival"
+        ]
+      ],
+      "levels": [
+        "enemy"
+      ]
+    },
+    "dlc/rival.reply:reply/rival.care": {
+      "axis": "attribute",
+      "cells": [
+        [
+          "rival"
+        ]
+      ],
+      "levels": [
+        "fond",
+        "enemy"
+      ]
+    },
+    "dlc/rival.reply:reply/rival.invite": {
+      "axis": "attribute",
+      "cells": [
+        [
+          "rival"
+        ]
+      ],
+      "levels": [
+        "fond"
+      ]
+    },
+    "dlc/rival.reply:reply/rival.complain": {
+      "axis": "attribute",
+      "cells": [
+        [
+          "rival"
+        ]
+      ],
+      "levels": [
+        "enemy"
+      ]
+    },
+    "dlc/rival.reply:reply/rival.thank": {
+      "axis": "attribute",
+      "cells": [
+        [
+          "rival"
+        ]
+      ],
+      "levels": [
+        "fond"
+      ]
+    },
+    "dlc/rival.reply:reply/rival.remember": {
+      "axis": "attribute",
+      "cells": [
+        [
+          "rival"
+        ]
+      ],
+      "levels": []
+    },
+    "dlc/rival.reply:reply/rival.chat": {
+      "axis": "attribute",
+      "cells": [
+        [
+          "rival"
+        ]
+      ],
+      "levels": []
+    },
+    "dlc/rival.reply:reply/rival.affection": {
+      "axis": "attribute",
+      "cells": [
+        [
+          "rival"
+        ]
+      ],
+      "levels": [
+        "fond"
+      ]
+    },
+    "dlc/rival.bystander:reply/rival.bystander": {
+      "axis": "role",
+      "cells": [
+        [
+          "bystander"
+        ]
+      ]
+    },
+    "dlc/gossip.reply:reply/gossip.received": {
+      "axis": "occasion",
+      "cells": [
+        [
+          "together"
+        ],
+        [
+          "sickness"
+        ],
+        [
+          "sleep"
+        ],
+        [
+          "argument"
+        ],
+        [
+          "work"
+        ],
+        [
+          "attribute"
+        ]
+      ],
+      "legacyCells": [
+        [
+          "together"
+        ],
+        [
+          "sickness"
+        ],
+        [
+          "argument"
+        ],
+        [
+          "work"
+        ],
+        [
+          "attribute"
+        ]
+      ]
+    }
+  },
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "locale",
+    "status",
+    "approved",
+    "exportable",
+    "contractRevision",
+    "content"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 2,
+      "type": "integer"
+    },
+    "locale": {
+      "const": "zh",
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "reviewed"
+      ]
+    },
+    "approved": {
+      "type": "boolean"
+    },
+    "exportable": {
+      "type": "boolean"
+    },
+    "contractRevision": {
+      "const": 1,
+      "type": "integer"
+    },
+    "content": {
+      "$ref": "#/$defs/content"
+    }
+  },
+  "$defs": {
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pack",
+        "documents"
+      ],
+      "properties": {
+        "pack": {
+          "$ref": "#/$defs/pack"
+        },
+        "documents": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/document"
+          }
+        }
+      }
+    },
+    "pack": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "packFormat",
+        "id",
+        "version",
+        "requires"
+      ],
+      "properties": {
+        "packFormat": {
+          "type": "integer",
+          "const": 2
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:[._-][a-z0-9]+)*$",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256,
+          "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+        },
+        "title": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [],
+          "properties": {
+            "zh": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256,
+              "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+            },
+            "default": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256,
+              "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+            }
+          }
+        },
+        "requires": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "contractVersion"
+          ],
+          "properties": {
+            "contractVersion": {
+              "type": "integer",
+              "const": 2
+            }
+          }
+        }
+      }
+    },
+    "document": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "request",
+        "locale",
+        "expression",
+        "candidates"
+      ],
+      "properties": {
+        "request": {
+          "description": "In a reply a is the responder and b is the previous speaker. For bystander replies third is the previous addressee. The partition describes the condition on the preceding turn, while a candidate tune describes the actual reply.",
+          "type": "string",
+          "enum": [
+            "dlc/expression",
+            "dlc/reply",
+            "dlc/bystander.reply",
+            "dlc/rival.reply",
+            "dlc/rival.bystander",
+            "dlc/gossip.reply",
+            "dlc/topic"
+          ]
+        },
+        "locale": {
+          "type": "string",
+          "const": "zh"
+        },
+        "expression": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "schema",
+            "situation",
+            "beat",
+            "partition"
+          ],
+          "properties": {
+            "schema": {
+              "type": "string",
+              "const": "social-dlc-v4"
+            },
+            "situation": {
+              "type": "string",
+              "pattern": "^(?:S(?:0[0-9]|1[0-9]|2[0-4])|reply|topic)$"
+            },
+            "beat": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256,
+              "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+            },
+            "partition": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "axis",
+                "values",
+                "cells"
+              ],
+              "properties": {
+                "axis": {
+                  "type": "string",
+                  "enum": [
+                    "stage",
+                    "attribute",
+                    "parameter",
+                    "role",
+                    "occasion",
+                    "tune",
+                    "topic"
+                  ]
+                },
+                "values": {
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 256,
+                    "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+                  }
+                },
+                "cells": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "id",
+                      "values"
+                    ],
+                    "properties": {
+                      "id": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 256,
+                        "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+                      },
+                      "values": {
+                        "type": "array",
+                        "minItems": 1,
+                        "uniqueItems": true,
+                        "items": {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 256,
+                          "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+                        }
+                      },
+                      "band": {
+                        "type": "string",
+                        "enum": [
+                          "unfamiliar",
+                          "friend",
+                          "lover",
+                          "cold_war",
+                          "ex"
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "candidates": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/candidate"
+          }
+        }
+      }
+    },
+    "candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "expression",
+        "turns"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256,
+          "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+        },
+        "locale": {
+          "type": "string",
+          "const": "zh"
+        },
+        "when": {
+          "$ref": "#/$defs/condition"
+        },
+        "weight": {
+          "type": "number",
+          "minimum": 1e-06
+        },
+        "fallback": {
+          "type": "boolean"
+        },
+        "cooldown": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "pairCycles",
+            "actorCycles",
+            "colonyCycles"
+          ],
+          "properties": {
+            "pairCycles": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "actorCycles": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "colonyCycles": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "diversityKey": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256,
+          "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+        },
+        "cooldownKey": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256,
+          "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+        },
+        "expression": {
+          "$ref": "#/$defs/expression"
+        },
+        "turns": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "speaker",
+              "text"
+            ],
+            "properties": {
+              "speaker": {
+                "type": "string",
+                "enum": [
+                  "a",
+                  "b",
+                  "third"
+                ]
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "gatheringIntroduction": {
+          "description": "Marks the actual shared gathering question in an S01 or S07 opener. Plain and each anchored tone are independent.",
+          "type": "object",
+          "additionalProperties": false,
+          "minProperties": 1,
+          "properties": {
+            "plain": {
+              "type": "boolean",
+              "const": true
+            },
+            "tones": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "impatient",
+                  "slow",
+                  "loud",
+                  "cold",
+                  "witty",
+                  "literary"
+                ]
+              }
+            }
+          }
+        },
+        "toneResponseMeanings": {
+          "description": "Response meaning of each marked tone. When present, an omitted tone has no response meaning.",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "impatient": {
+              "$ref": "#/$defs/responseMeaning"
+            },
+            "slow": {
+              "$ref": "#/$defs/responseMeaning"
+            },
+            "loud": {
+              "$ref": "#/$defs/responseMeaning"
+            },
+            "cold": {
+              "$ref": "#/$defs/responseMeaning"
+            },
+            "witty": {
+              "$ref": "#/$defs/responseMeaning"
+            },
+            "literary": {
+              "$ref": "#/$defs/responseMeaning"
+            }
+          }
+        },
+        "tones": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "impatient",
+            "slow",
+            "loud",
+            "cold",
+            "witty",
+            "literary"
+          ],
+          "properties": {
+            "impatient": {
+              "type": "string",
+              "minLength": 1
+            },
+            "slow": {
+              "type": "string",
+              "minLength": 1
+            },
+            "loud": {
+              "type": "string",
+              "minLength": 1
+            },
+            "cold": {
+              "type": "string",
+              "minLength": 1
+            },
+            "witty": {
+              "type": "string",
+              "minLength": 1
+            },
+            "literary": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "responseMeaning": {
+      "type": "string",
+      "enum": [
+        "food_stock",
+        "food_portion",
+        "food_named",
+        "food_same",
+        "food_taste",
+        "shared_work"
+      ]
+    },
+    "expression": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cell",
+        "slot",
+        "kind",
+        "truth",
+        "requiredFacts",
+        "evidence",
+        "communicates"
+      ],
+      "properties": {
+        "cell": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256,
+          "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+        },
+        "slot": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256,
+          "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+        },
+        "parameter": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256,
+          "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+        },
+        "responseMeaning": {
+          "$ref": "#/$defs/responseMeaning",
+          "description": "A fact actually spoken in the plain topic line. The tones inherit it when toneResponseMeanings is absent."
+        },
+        "named": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256,
+          "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+        },
+        "logicAction": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256,
+          "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+        },
+        "next": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 256,
+          "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+        },
+        "pairedFrom": {
+          "description": "Exact same-pack predecessor as request ID:candidate ID. Required only for kind paired.",
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 256,
+          "pattern": "^[^:\\u0000-\\u001f\\u007f-\\u009f]+:[^\\u0000-\\u001f\\u007f-\\u009f]+$"
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "fallback",
+            "memory",
+            "attribute",
+            "state",
+            "parameter",
+            "featured",
+            "topic",
+            "paired"
+          ]
+        },
+        "stage": {
+          "type": "string",
+          "enum": [
+            "new",
+            "acquainted",
+            "friend",
+            "best_friend",
+            "crush",
+            "lover",
+            "partner",
+            "cold_war",
+            "ex"
+          ]
+        },
+        "memory": {
+          "type": "string",
+          "enum": [
+            "habit",
+            "shared_activity",
+            "shared_work",
+            "care",
+            "endured",
+            "gathering",
+            "missed",
+            "argument",
+            "consideration",
+            "guide",
+            "milestone",
+            "shared_loss",
+            "arrangement"
+          ]
+        },
+        "attribute": {
+          "type": "string",
+          "enum": [
+            "rival",
+            "kindred",
+            "romantic_rival"
+          ]
+        },
+        "level": {
+          "type": "string",
+          "enum": [
+            "fond",
+            "rival",
+            "enemy",
+            "secret",
+            "open"
+          ]
+        },
+        "state": {
+          "type": "string",
+          "enum": [
+            "self.stressed",
+            "other.stressed",
+            "self.tired",
+            "other.tired",
+            "self.hungry",
+            "other.hungry",
+            "self.sick",
+            "other.sick",
+            "self.recovered",
+            "other.recovered",
+            "self.joyful",
+            "other.joyful",
+            "self.ate_well",
+            "other.ate_well",
+            "short_time",
+            "colony_trouble"
+          ]
+        },
+        "tune": {
+          "type": "string",
+          "enum": [
+            "tease",
+            "care",
+            "invite",
+            "complain",
+            "thank",
+            "remember",
+            "chat",
+            "affection",
+            "apologize",
+            "announce"
+          ]
+        },
+        "topic": {
+          "type": "string",
+          "enum": [
+            "foodie",
+            "anxious",
+            "gossip",
+            "literal",
+            "sentimental",
+            "irritable"
+          ]
+        },
+        "presentationIntent": {
+          "type": "string",
+          "enum": [
+            "face",
+            "greet",
+            "speak",
+            "laugh",
+            "concern",
+            "affection",
+            "downcast",
+            "displeased",
+            "cheer",
+            "dance",
+            "silent",
+            "none"
+          ]
+        },
+        "truth": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B",
+            "C"
+          ]
+        },
+        "requiredFacts": {
+          "type": "array",
+          "minItems": 0,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "dlc.meal.active_edible",
+              "dlc.meal.quality_high",
+              "dlc.meal.quality_low",
+              "dlc.meal.portion_calories",
+              "dlc.meal.peer_same_food",
+              "dlc.meal.actual_table",
+              "dlc.meal.table_material",
+              "dlc.work.active",
+              "dlc.work.current_target",
+              "dlc.work.active_food_recipe",
+              "dlc.work.dig_material",
+              "dlc.work.unfinished",
+              "dlc.world.edible_calories",
+              "dlc.cell.oxygen_mass",
+              "dlc.cell.gas_mass_low",
+              "dlc.cell.temperature",
+              "dlc.cell.temperature_hot",
+              "dlc.cell.decor_negative",
+              "dlc.cell.foundation_material",
+              "dlc.room.visible_edible",
+              "dlc.room.edible_warm",
+              "dlc.room.visible_critter",
+              "dlc.room.visible_plant",
+              "dlc.room.visible_ladder",
+              "dlc.room.loose_debris",
+              "dlc.room.loose_nonfood_material",
+              "dlc.clock.late_cycle",
+              "dlc.memory.mutual_habit_here",
+              "dlc.memory.mutual_shared_work",
+              "dlc.gossip.together_direct",
+              "dlc.gossip.companionship_direct",
+              "dlc.gossip.sickness_direct",
+              "dlc.gossip.sleep_direct",
+              "dlc.gossip.argument_direct",
+              "dlc.gossip.work_direct",
+              "dlc.gossip.work_type_direct",
+              "dlc.gossip.union_direct",
+              "dlc.gossip.partnership_direct",
+              "dlc.gossip.kindred_direct",
+              "dlc.gossip.rival_direct",
+              "dlc.gossip.rival_fond_direct",
+              "dlc.gossip.rival_enemy_direct",
+              "dlc.gossip.rival_attribute_direct",
+              "dlc.gossip.meeting_witnessed",
+              "dlc.value.cell.foundation.material.name",
+              "dlc.value.cell.gas.mass.low.g",
+              "dlc.value.cell.oxygen.mass.g",
+              "dlc.value.cell.temperature.c",
+              "dlc.value.gossip.argument.direct.other.actor",
+              "dlc.value.gossip.companionship.direct.other.actor",
+              "dlc.value.gossip.sickness.direct.patient",
+              "dlc.value.gossip.sleep.direct.actor",
+              "dlc.value.gossip.together.direct.other.actor",
+              "dlc.value.gossip.work.direct.actor",
+              "dlc.value.gossip.work.direct.place.name",
+              "dlc.value.gossip.work.type.direct.actor",
+              "dlc.value.gossip.work.type.direct.job.name",
+              "dlc.value.gossip.union.direct.actor",
+              "dlc.value.gossip.union.direct.paired.actor",
+              "dlc.value.gossip.partnership.direct.actor",
+              "dlc.value.gossip.partnership.direct.paired.actor",
+              "dlc.value.gossip.kindred.direct.actor",
+              "dlc.value.gossip.kindred.direct.paired.actor",
+              "dlc.value.gossip.rival.direct.actor",
+              "dlc.value.gossip.rival.direct.paired.actor",
+              "dlc.value.gossip.rival.fond.direct.actor",
+              "dlc.value.gossip.rival.fond.direct.paired.actor",
+              "dlc.value.gossip.rival.enemy.direct.actor",
+              "dlc.value.gossip.rival.enemy.direct.paired.actor",
+              "dlc.value.gossip.rival.attribute.direct.actor",
+              "dlc.value.gossip.rival.attribute.direct.paired.actor",
+              "dlc.value.gossip.meeting.witnessed.actor",
+              "dlc.value.gossip.meeting.witnessed.paired.actor",
+              "dlc.value.meal.active.edible.name",
+              "dlc.value.meal.portion.calories.kcal",
+              "dlc.value.meal.table.material.name",
+              "dlc.value.room.loose.nonfood.material.name",
+              "dlc.value.room.visible.critter.name",
+              "dlc.value.room.visible.edible.name",
+              "dlc.value.room.visible.plant.name",
+              "dlc.value.work.active.food.recipe.output.name",
+              "dlc.value.work.current.target.name",
+              "dlc.value.work.dig.material.name",
+              "dlc.value.world.edible.calories.kcal"
+            ]
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 0,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256,
+            "pattern": "^[^\\u0000-\\u001f\\u007f]+$"
+          }
+        },
+        "communicates": {
+          "type": "array",
+          "minItems": 0,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "dlc.gossip.together_direct",
+              "dlc.gossip.companionship_direct",
+              "dlc.gossip.sickness_direct",
+              "dlc.gossip.sleep_direct",
+              "dlc.gossip.argument_direct",
+              "dlc.gossip.work_direct",
+              "dlc.gossip.work_type_direct",
+              "dlc.gossip.union_direct",
+              "dlc.gossip.partnership_direct",
+              "dlc.gossip.kindred_direct",
+              "dlc.gossip.rival_direct",
+              "dlc.gossip.rival_fond_direct",
+              "dlc.gossip.rival_enemy_direct",
+              "dlc.gossip.rival_attribute_direct",
+              "dlc.gossip.meeting_witnessed",
+              "dlc.company.recovery.self"
+            ]
+          }
+        },
+        "attributeTarget": {
+          "type": "string",
+          "enum": [
+            "listener",
+            "third",
+            "absent_partner"
+          ]
+        },
+        "attributeExpression": {
+          "type": "string",
+          "enum": [
+            "known",
+            "reveal",
+            "level_change"
+          ]
+        }
+      }
+    },
+    "condition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [],
+      "properties": {
+        "dlc.meal.active_edible": {
+          "type": "boolean"
+        },
+        "dlc.meal.quality_high": {
+          "type": "boolean"
+        },
+        "dlc.meal.quality_low": {
+          "type": "boolean"
+        },
+        "dlc.meal.portion_calories": {
+          "type": "boolean"
+        },
+        "dlc.meal.peer_same_food": {
+          "type": "boolean"
+        },
+        "dlc.meal.actual_table": {
+          "type": "boolean"
+        },
+        "dlc.meal.table_material": {
+          "type": "boolean"
+        },
+        "dlc.work.active": {
+          "type": "boolean"
+        },
+        "dlc.work.current_target": {
+          "type": "boolean"
+        },
+        "dlc.work.active_food_recipe": {
+          "type": "boolean"
+        },
+        "dlc.work.dig_material": {
+          "type": "boolean"
+        },
+        "dlc.work.unfinished": {
+          "type": "boolean"
+        },
+        "dlc.world.edible_calories": {
+          "type": "boolean"
+        },
+        "dlc.cell.oxygen_mass": {
+          "type": "boolean"
+        },
+        "dlc.cell.gas_mass_low": {
+          "type": "boolean"
+        },
+        "dlc.cell.temperature": {
+          "type": "boolean"
+        },
+        "dlc.cell.temperature_hot": {
+          "type": "boolean"
+        },
+        "dlc.cell.decor_negative": {
+          "type": "boolean"
+        },
+        "dlc.cell.foundation_material": {
+          "type": "boolean"
+        },
+        "dlc.room.visible_edible": {
+          "type": "boolean"
+        },
+        "dlc.room.edible_warm": {
+          "type": "boolean"
+        },
+        "dlc.room.visible_critter": {
+          "type": "boolean"
+        },
+        "dlc.room.visible_plant": {
+          "type": "boolean"
+        },
+        "dlc.room.visible_ladder": {
+          "type": "boolean"
+        },
+        "dlc.room.loose_debris": {
+          "type": "boolean"
+        },
+        "dlc.room.loose_nonfood_material": {
+          "type": "boolean"
+        },
+        "dlc.clock.late_cycle": {
+          "type": "boolean"
+        },
+        "dlc.memory.mutual_habit_here": {
+          "type": "boolean"
+        },
+        "dlc.memory.mutual_shared_work": {
+          "type": "boolean"
+        },
+        "dlc.gossip.together_direct": {
+          "type": "boolean"
+        },
+        "dlc.gossip.companionship_direct": {
+          "type": "boolean"
+        },
+        "dlc.gossip.sickness_direct": {
+          "type": "boolean"
+        },
+        "dlc.gossip.sleep_direct": {
+          "type": "boolean"
+        },
+        "dlc.gossip.argument_direct": {
+          "type": "boolean"
+        },
+        "dlc.gossip.work_direct": {
+          "type": "boolean"
+        },
+        "dlc.gossip.work_type_direct": {
+          "type": "boolean"
+        },
+        "dlc.gossip.union_direct": {
+          "type": "boolean"
+        },
+        "dlc.gossip.partnership_direct": {
+          "type": "boolean"
+        },
+        "dlc.gossip.kindred_direct": {
+          "type": "boolean"
+        },
+        "dlc.gossip.rival_direct": {
+          "type": "boolean"
+        },
+        "dlc.gossip.rival_fond_direct": {
+          "type": "boolean"
+        },
+        "dlc.gossip.rival_enemy_direct": {
+          "type": "boolean"
+        },
+        "dlc.gossip.rival_attribute_direct": {
+          "type": "boolean"
+        },
+        "dlc.gossip.meeting_witnessed": {
+          "type": "boolean"
+        },
+        "$any": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "$not": {
+          "$ref": "#/$defs/condition"
+        }
+      }
+    }
+  },
+  "x-dlc-gossip-disclosures": {
+    "$comment": "Exact direct-claim bindings from DlcTopicFactProducer and the dlc/topic request.",
+    "bindings": {
+      "dlc.gossip.together_direct": [
+        "dlc.value.gossip.together.direct.other.actor"
+      ],
+      "dlc.gossip.companionship_direct": [
+        "dlc.value.gossip.companionship.direct.other.actor"
+      ],
+      "dlc.gossip.sickness_direct": [
+        "dlc.value.gossip.sickness.direct.patient"
+      ],
+      "dlc.gossip.sleep_direct": [
+        "dlc.value.gossip.sleep.direct.actor"
+      ],
+      "dlc.gossip.argument_direct": [
+        "dlc.value.gossip.argument.direct.other.actor"
+      ],
+      "dlc.gossip.work_direct": [
+        "dlc.value.gossip.work.direct.actor",
+        "dlc.value.gossip.work.direct.place.name"
+      ],
+      "dlc.gossip.work_type_direct": [
+        "dlc.value.gossip.work.type.direct.actor",
+        "dlc.value.gossip.work.type.direct.job.name"
+      ],
+      "dlc.gossip.union_direct": [
+        "dlc.value.gossip.union.direct.actor",
+        "dlc.value.gossip.union.direct.paired.actor"
+      ],
+      "dlc.gossip.partnership_direct": [
+        "dlc.value.gossip.partnership.direct.actor",
+        "dlc.value.gossip.partnership.direct.paired.actor"
+      ],
+      "dlc.gossip.kindred_direct": [
+        "dlc.value.gossip.kindred.direct.actor",
+        "dlc.value.gossip.kindred.direct.paired.actor"
+      ],
+      "dlc.gossip.rival_direct": [
+        "dlc.value.gossip.rival.direct.actor",
+        "dlc.value.gossip.rival.direct.paired.actor"
+      ],
+      "dlc.gossip.rival_fond_direct": [
+        "dlc.value.gossip.rival.fond.direct.actor",
+        "dlc.value.gossip.rival.fond.direct.paired.actor"
+      ],
+      "dlc.gossip.rival_enemy_direct": [
+        "dlc.value.gossip.rival.enemy.direct.actor",
+        "dlc.value.gossip.rival.enemy.direct.paired.actor"
+      ],
+      "dlc.gossip.rival_attribute_direct": [
+        "dlc.value.gossip.rival.attribute.direct.actor",
+        "dlc.value.gossip.rival.attribute.direct.paired.actor"
+      ],
+      "dlc.gossip.meeting_witnessed": [
+        "dlc.value.gossip.meeting.witnessed.actor",
+        "dlc.value.gossip.meeting.witnessed.paired.actor"
+      ]
+    }
+  },
+  "x-dlc-text": {
+    "$comment": "Projection of the product generated contracts/v2/v2-contract.json and V2Renderer / pack text limits. Placeholder budgets use VisibleKind precedence and omit names that cannot render in this request.",
+    "maxHan": 24,
+    "turnMaxUtf16": 400,
+    "toneMaxUtf16": 256,
+    "personForms": [
+      "subject",
+      "object",
+      "possessive",
+      "possessiveCapitalized",
+      "pairSubject",
+      "pairObject",
+      "pairPossessive",
+      "pairReflexive"
+    ],
+    "requests": {
+      "dlc/expression": {
+        "actors": [
+          "a",
+          "b",
+          "third"
+        ],
+        "placeholders": {
+          "a": 5,
+          "a.activity": 7,
+          "a.food": 5,
+          "a.job": 7,
+          "a.name": 5,
+          "a.target": 10,
+          "b": 5,
+          "b.activity": 7,
+          "b.food": 5,
+          "b.job": 7,
+          "b.name": 5,
+          "b.target": 10,
+          "pair": 11,
+          "pair.commonTopic": 0,
+          "past.activity.facility": 10,
+          "past.care.caregiver": 5,
+          "past.care.condition": 10,
+          "past.care.patient": 5,
+          "past.habit.meetings": 5,
+          "past.habit.place": 10,
+          "past.milestone.cycle": 5,
+          "past.milestone.place": 10,
+          "past.loss.name": 5,
+          "past.missed.count": 5,
+          "past.partner.name": 5,
+          "scene.trigger": 0,
+          "third": 5,
+          "topic.id": 0,
+          "topic.subject": 4
+        }
+      },
+      "dlc/reply": {
+        "actors": [
+          "a",
+          "b",
+          "third"
+        ],
+        "placeholders": {
+          "a": 5,
+          "a.activity": 7,
+          "a.food": 5,
+          "a.job": 7,
+          "a.name": 5,
+          "a.target": 10,
+          "b": 5,
+          "b.activity": 7,
+          "b.food": 5,
+          "b.job": 7,
+          "b.name": 5,
+          "b.target": 10,
+          "pair": 11,
+          "pair.commonTopic": 0,
+          "past.activity.facility": 10,
+          "past.care.caregiver": 5,
+          "past.care.condition": 10,
+          "past.care.patient": 5,
+          "past.habit.meetings": 5,
+          "past.habit.place": 10,
+          "scene.trigger": 0,
+          "third": 5,
+          "topic.id": 0,
+          "topic.subject": 4
+        }
+      },
+      "dlc/bystander.reply": {
+        "actors": [
+          "a",
+          "b",
+          "third"
+        ],
+        "placeholders": {
+          "a": 5,
+          "b": 5,
+          "third": 5,
+          "pair": 11
+        }
+      },
+      "dlc/topic": {
+        "actors": [
+          "a",
+          "b",
+          "third"
+        ],
+        "placeholders": {
+          "a": 5,
+          "b": 5,
+          "dlc.value.cell.foundation.material.name": 7,
+          "dlc.value.cell.gas.mass.low.g": 0,
+          "dlc.value.cell.oxygen.mass.g": 0,
+          "dlc.value.cell.temperature.c": 0,
+          "dlc.value.gossip.argument.direct.other.actor": 5,
+          "dlc.value.gossip.companionship.direct.other.actor": 5,
+          "dlc.value.gossip.kindred.direct.actor": 5,
+          "dlc.value.gossip.kindred.direct.paired.actor": 5,
+          "dlc.value.gossip.meeting.witnessed.actor": 5,
+          "dlc.value.gossip.meeting.witnessed.paired.actor": 5,
+          "dlc.value.gossip.partnership.direct.actor": 5,
+          "dlc.value.gossip.partnership.direct.paired.actor": 5,
+          "dlc.value.gossip.rival.attribute.direct.actor": 5,
+          "dlc.value.gossip.rival.attribute.direct.paired.actor": 5,
+          "dlc.value.gossip.rival.direct.actor": 5,
+          "dlc.value.gossip.rival.direct.paired.actor": 5,
+          "dlc.value.gossip.rival.enemy.direct.actor": 5,
+          "dlc.value.gossip.rival.enemy.direct.paired.actor": 5,
+          "dlc.value.gossip.rival.fond.direct.actor": 5,
+          "dlc.value.gossip.rival.fond.direct.paired.actor": 5,
+          "dlc.value.gossip.sickness.direct.patient": 5,
+          "dlc.value.gossip.sleep.direct.actor": 5,
+          "dlc.value.gossip.together.direct.other.actor": 5,
+          "dlc.value.gossip.union.direct.actor": 5,
+          "dlc.value.gossip.union.direct.paired.actor": 5,
+          "dlc.value.gossip.work.direct.actor": 5,
+          "dlc.value.gossip.work.direct.place.name": 5,
+          "dlc.value.gossip.work.type.direct.actor": 5,
+          "dlc.value.gossip.work.type.direct.job.name": 7,
+          "dlc.value.meal.active.edible.name": 5,
+          "dlc.value.meal.portion.calories.kcal": 0,
+          "dlc.value.meal.table.material.name": 7,
+          "dlc.value.room.loose.nonfood.material.name": 7,
+          "dlc.value.room.visible.critter.name": 7,
+          "dlc.value.room.visible.edible.name": 7,
+          "dlc.value.room.visible.plant.name": 7,
+          "dlc.value.work.active.food.recipe.output.name": 5,
+          "dlc.value.work.current.target.name": 10,
+          "dlc.value.work.dig.material.name": 7,
+          "dlc.value.world.edible.calories.kcal": 0,
+          "pair": 11,
+          "past.activity.facility": 10,
+          "past.care.caregiver": 5,
+          "past.care.condition": 10,
+          "past.care.patient": 5,
+          "past.habit.meetings": 5,
+          "past.habit.place": 10,
+          "third": 5
+        }
+      },
+      "dlc/rival.reply": {
+        "actors": [
+          "a",
+          "b"
+        ],
+        "placeholders": {
+          "a": 5,
+          "b": 5,
+          "pair": 11
+        }
+      },
+      "dlc/rival.bystander": {
+        "actors": [
+          "a",
+          "b",
+          "third"
+        ],
+        "placeholders": {
+          "a": 5,
+          "b": 5,
+          "third": 5,
+          "pair": 11
+        }
+      },
+      "dlc/gossip.reply": {
+        "actors": [
+          "a",
+          "b"
+        ],
+        "placeholders": {
+          "a": 5,
+          "b": 5,
+          "pair": 11
+        }
+      }
+    }
+  }
+}

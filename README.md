@@ -1,8 +1,20 @@
 # oni-ai-social-i18n
 
-Public schema-v2 content for ONI Social Life. Runtime contracts are language-neutral, while
-reviewed Simplified Chinese (`zh`) is the sole editorial and translation source. The complete
-stable release set is `zh`, `en`, `ko`, `ru`, `ja`, and `vi`.
+Public content downloads for ONI Social Life. The Mod includes six offline base packs and
+reads this repository's `content-packs.json` when a player opens Online packs.
+
+- `extensionPacks` lists available downloads with their versions, languages, compatible runtime
+  contracts, dependencies, paths, and SHA-256 checksums.
+- `baseReleases` maps each synchronized Mod version to a base content version and six
+  immutable pack files under `base-packs/<modVersion>/`. The Mod release workflow owns these files.
+- Official optional dialogue is authored under `locales/zh/dlc*`; community packs may use any of
+  the six supported locales and live under `community-packs/`.
+- Players can download merged extensions without waiting for a new Mod release. See
+  [CONTRIBUTING.md](CONTRIBUTING.md) for the PR workflow.
+
+The structured catalogs below retain the original schema-v2 editorial structure and validation.
+The Mod repository owns the active source for bundled base content. The complete stable locale
+set is `zh`, `en`, `ko`, `ru`, `ja`, and `vi`.
 
 - `contracts/` owns language-neutral UI keys, prompt IDs, storylets, Chronicle pools and slots.
 - `locales/<locale>/` owns that locale's complete text, Dialogue candidates and Chronicle
@@ -16,8 +28,7 @@ stable release set is `zh`, `en`, `ko`, `ru`, `ja`, and `vi`.
 - `manifest.json` alone controls locale lifecycle and shipping. Only complete `stable` locales
   ship; machine-generated `draft` content never does.
 
-Run `python3 tools/validate.py` for authoring plus release-quality validation,
-`python3 tools/export.py` to regenerate the frozen files, and `make check` before review.
+Run `make export` to regenerate `dist/` and the public index. Run `make check` before review.
 
 Translate and review the target locale directly in the same JSON structure as the Chinese source.
 Keeping IDs, turns, slots, variables and scene context in place avoids a lossy export/re-import step.
@@ -33,13 +44,34 @@ Stable locales require 100% exact native UI and Prompt content plus an exact nat
 every Dialogue storylet and Chronicle pool. Any normal fallback is a release error. Draft and
 stale entries remain structurally validated but are excluded from dist.
 
+## Optional DLC packs
+
+The original pack uses `locales/zh/dlc.json`. Additional independent packs use
+`locales/zh/dlc/<packId>.json` and keep their runtime pack ID as their filename. Each schema-v2 wrapper
+contains `locale`, `status`, `approved`, `exportable`, `contractRevision`, and raw
+runtime `content` (`pack` plus whole-beat `documents`). `make validate` checks draft
+packs, including facts, partition coverage, one six-tone anchor per ordinary slot,
+and the static 24-character text limit. Runtime checks the limit again after binding
+dynamic placeholders.
+
+Normal export writes the original pack to `dist/dlc/zh.json` and each named pack to
+`dist/dlc/zh.<packId>.json`. Each pack requires the exact combination
+`status: "reviewed"`, `approved: true`, `exportable: true`, and `contractRevision: 1`.
+A valid `draft` keeps both flags false and exports nothing; inconsistent approval
+flags fail validation. This family does not require six-language copies or alter
+the existing UI, Prompt, Dialogue, or Chronicle completeness gates and fallback rules.
+
+The runtime manifest adds optional `dlcPacks` entries only for exported packs. Each
+entry records `locale`, `path`, `packId`, `version`, `packFormat`, `contractVersion`,
+`contractRevision`, and the SHA-256 `hash` of the exact UTF-8 pack bytes, including
+their final newline. These entries enter the root `snapshotHash`; legacy locale
+`familyHashes` and snapshots remain independent. With no approved DLC, all existing
+runtime files retain their original bytes. Approval tests use explicit temporary
+fixture copies and never change the real source approval state.
+
 ## Chronicle stability and compatibility
 
 Every locale has `stability/chronicle.json`. Published `(locale, templateId)` identities are never
 reused; retired templates stay present with `deprecated: true`. Old-save mappings live under
 `contracts/compatibility/` and the frozen compatibility dist. Compatibility does not require a
 new locale to copy historical zh/en IDs.
-
-During development, `contentVersion` follows the tracked Mod/i18n pairing. Only the maintainer's
-explicit release operation creates immutable `i18n-vX.Y.Z` tags; Mod and i18n must be released as
-one reviewed pairing.
