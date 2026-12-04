@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "baseReleases": {},
+  "extensionPacks": [
+    {
+      "id": "hank.social-dlc.confession.zh",
+      "version": "1.0.0",
+      "title": {
+        "default": "告白与婉拒",
+        "zh": "告白与婉拒"
+      },
+      "locale": "zh",
+      "contractVersion": 2,
+      "path": "dist/dlc/zh.hank.social-dlc.confession.zh.json",
+      "sha256": "6c7818b510b906630225317fba588a79ac00223931dceb73a7e081447cb656e5",
+      "requiresPacks": []
+    },
+    {
+      "id": "hank.social-dlc.daily-topics.zh",
+      "version": "1.0.0",
+      "title": {
+        "default": "工作与休闲话题",
+        "zh": "工作与休闲话题"
+      },
+      "locale": "zh",
+      "contractVersion": 2,
+      "path": "dist/dlc/zh.hank.social-dlc.daily-topics.zh.json",
+      "sha256": "f38fe519b3e317ed8a34fd25baebb3fa156d59570a70f78735dda43b64fa9279",
+      "requiresPacks": [
+        "hank.social-dlc.everyday-dialogue.zh"
+      ]
+    },
+    {
+      "id": "hank.social-dlc.everyday-dialogue.zh",
+      "version": "0.15.7",
+      "title": {
+        "default": "日常社交对白",
+        "zh": "日常社交对白"
+      },
+      "locale": "zh",
+      "contractVersion": 2,
+      "path": "dist/dlc/zh.json",
+      "sha256": "7e7e81db26821c00f4b1102cf9e7937c721538bbaba04755e26c9fa182be75e0",
+      "requiresPacks": []
+    }
+  ]
+}

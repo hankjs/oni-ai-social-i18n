@@ -1,0 +1,592 @@
+{
+  "schemaVersion": 2,
+  "locale": "zh",
+  "status": "reviewed",
+  "approved": true,
+  "exportable": true,
+  "contractRevision": 1,
+  "content": {
+    "pack": {
+      "packFormat": 2,
+      "id": "hank.social-dlc.daily-topics.zh",
+      "version": "1.0.0",
+      "title": {
+        "default": "工作与休闲话题",
+        "zh": "工作与休闲话题"
+      },
+      "requires": {
+        "contractVersion": 2
+      }
+    },
+    "documents": [
+      {
+        "request": "dlc/topic",
+        "locale": "zh",
+        "expression": {
+          "schema": "social-dlc-v4",
+          "situation": "topic",
+          "beat": "work",
+          "partition": {
+            "axis": "topic",
+            "values": [
+              "foodie",
+              "anxious",
+              "gossip",
+              "literal",
+              "sentimental",
+              "irritable"
+            ],
+            "cells": [
+              {
+                "id": "foodie",
+                "values": [
+                  "foodie"
+                ]
+              },
+              {
+                "id": "anxious",
+                "values": [
+                  "anxious"
+                ]
+              },
+              {
+                "id": "gossip",
+                "values": [
+                  "gossip"
+                ]
+              },
+              {
+                "id": "literal",
+                "values": [
+                  "literal"
+                ]
+              },
+              {
+                "id": "sentimental",
+                "values": [
+                  "sentimental"
+                ]
+              },
+              {
+                "id": "irritable",
+                "values": [
+                  "irritable"
+                ]
+              }
+            ]
+          }
+        },
+        "candidates": [
+          {
+            "id": "community.topic.foodie.work.dig-hungry",
+            "fallback": false,
+            "weight": 1,
+            "expression": {
+              "cell": "foodie",
+              "slot": "community.topic.foodie.work.dig-hungry",
+              "kind": "topic",
+              "tune": "chat",
+              "truth": "C",
+              "requiredFacts": [
+                "dlc.work.dig_material",
+                "dlc.value.work.dig.material.name"
+              ],
+              "evidence": [],
+              "communicates": [],
+              "topic": "foodie"
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "这块{dlc.value.work.dig.material.name}挖得我肚子直叫，可惜不能吃。"
+              }
+            ],
+            "tones": {
+              "impatient": "挖{dlc.value.work.dig.material.name}。饿了。又不能吃。快挖完。",
+              "slow": "挖着{dlc.value.work.dig.material.name}呀……肚子都挖空了……",
+              "loud": "挖{dlc.value.work.dig.material.name}挖得我好饿！它要是能吃就好了！",
+              "cold": "挖{dlc.value.work.dig.material.name}，饿了。",
+              "witty": "这块{dlc.value.work.dig.material.name}要是能吃~我早挖完了。",
+              "literary": "凿{dlc.value.work.dig.material.name}良久，腹中已空，惜其不可食。"
+            },
+            "when": {
+              "dlc.work.dig_material": true
+            }
+          },
+          {
+            "id": "community.topic.anxious.work.dig-pocket",
+            "fallback": false,
+            "weight": 1,
+            "expression": {
+              "cell": "anxious",
+              "slot": "community.topic.anxious.work.dig-pocket",
+              "kind": "topic",
+              "tune": "chat",
+              "truth": "C",
+              "requiredFacts": [
+                "dlc.work.dig_material",
+                "dlc.value.work.dig.material.name"
+              ],
+              "evidence": [],
+              "communicates": [],
+              "topic": "anxious"
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "挖开这块{dlc.value.work.dig.material.name}，后头可别是一兜污染氧。"
+              }
+            ],
+            "tones": {
+              "impatient": "挖{dlc.value.work.dig.material.name}呢。后头别有污染氧。快挖完。",
+              "slow": "挖开这块{dlc.value.work.dig.material.name}呀……后头不会冒污染氧吧……",
+              "loud": "这块{dlc.value.work.dig.material.name}后头要是有污染氧可怎么办！",
+              "cold": "挖{dlc.value.work.dig.material.name}。小心后头有污染氧。",
+              "witty": "这块{dlc.value.work.dig.material.name}后头~可别藏着一兜污染氧呀。",
+              "literary": "凿开这方{dlc.value.work.dig.material.name}，唯恐其后涌出污染氧。"
+            },
+            "when": {
+              "dlc.work.dig_material": true
+            }
+          },
+          {
+            "id": "community.topic.gossip.work.work-type",
+            "fallback": false,
+            "weight": 1,
+            "expression": {
+              "cell": "gossip",
+              "slot": "b8.topic.gossip.work.work-place",
+              "kind": "topic",
+              "tune": "chat",
+              "truth": "B",
+              "requiredFacts": [
+                "dlc.gossip.work_type_direct",
+                "dlc.value.gossip.work.type.direct.actor",
+                "dlc.value.gossip.work.type.direct.job.name"
+              ],
+              "evidence": [
+                "dlc.gossip.work_type_direct"
+              ],
+              "communicates": [
+                "dlc.gossip.work_type_direct"
+              ],
+              "topic": "gossip"
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "{dlc.value.gossip.work.type.direct.job.name}这活，我见{dlc.value.gossip.work.type.direct.actor}干过。"
+              }
+            ],
+            "tones": {
+              "impatient": "{dlc.value.gossip.work.type.direct.job.name}这活，我见{dlc.value.gossip.work.type.direct.actor}干过。亲眼见的。",
+              "slow": "{dlc.value.gossip.work.type.direct.job.name}这活呀……我见过{dlc.value.gossip.work.type.direct.actor}干。",
+              "loud": "{dlc.value.gossip.work.type.direct.job.name}这活，我可亲眼见{dlc.value.gossip.work.type.direct.actor}干过！",
+              "cold": "{dlc.value.gossip.work.type.direct.job.name}这活，{dlc.value.gossip.work.type.direct.actor}干过。我见的。",
+              "witty": "{dlc.value.gossip.work.type.direct.job.name}这活嘛~我撞见过{dlc.value.gossip.work.type.direct.actor}在干。",
+              "literary": "{dlc.value.gossip.work.type.direct.job.name}这份差事，我曾见{dlc.value.gossip.work.type.direct.actor}做过。"
+            },
+            "when": {
+              "dlc.gossip.work_type_direct": true
+            }
+          },
+          {
+            "id": "community.topic.literal.work.loose-pile",
+            "fallback": false,
+            "weight": 1,
+            "expression": {
+              "cell": "literal",
+              "slot": "community.topic.literal.work.loose-pile",
+              "kind": "topic",
+              "tune": "chat",
+              "truth": "C",
+              "requiredFacts": [
+                "dlc.room.loose_nonfood_material",
+                "dlc.work.active",
+                "dlc.value.room.loose.nonfood.material.name"
+              ],
+              "evidence": [],
+              "communicates": [],
+              "topic": "literal"
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "地上那堆{dlc.value.room.loose.nonfood.material.name}，它知道自己该去哪儿吗？"
+              }
+            ],
+            "tones": {
+              "impatient": "那堆{dlc.value.room.loose.nonfood.material.name}。它知道该去哪儿吗？快说。",
+              "slow": "地上那堆{dlc.value.room.loose.nonfood.material.name}呀……它知道该去哪儿吗……",
+              "loud": "地上那堆{dlc.value.room.loose.nonfood.material.name}！它知道自己该去哪儿吗！",
+              "cold": "那堆{dlc.value.room.loose.nonfood.material.name}，知道自己该去哪吗。",
+              "witty": "那堆{dlc.value.room.loose.nonfood.material.name}躺在地上~是在等谁来认领？",
+              "literary": "地上{dlc.value.room.loose.nonfood.material.name}散落，可知自身归处？"
+            },
+            "when": {
+              "dlc.room.loose_nonfood_material": true,
+              "dlc.work.active": true
+            }
+          },
+          {
+            "id": "community.topic.sentimental.work.critter-company",
+            "fallback": false,
+            "weight": 1,
+            "expression": {
+              "cell": "sentimental",
+              "slot": "community.topic.sentimental.work.critter-company",
+              "kind": "topic",
+              "tune": "chat",
+              "truth": "C",
+              "requiredFacts": [
+                "dlc.room.visible_critter",
+                "dlc.work.active",
+                "dlc.value.room.visible.critter.name"
+              ],
+              "evidence": [],
+              "communicates": [],
+              "topic": "sentimental"
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "{dlc.value.room.visible.critter.name}也在这儿晃悠，干活都热闹点。"
+              }
+            ],
+            "tones": {
+              "impatient": "{dlc.value.room.visible.critter.name}在这儿晃。行，热闹点。",
+              "slow": "{dlc.value.room.visible.critter.name}也在这儿呀……干活热闹点了……",
+              "loud": "{dlc.value.room.visible.critter.name}也在这儿！干活都热闹了！",
+              "cold": "{dlc.value.room.visible.critter.name}在这儿。挺热闹。",
+              "witty": "{dlc.value.room.visible.critter.name}也来凑热闹~这活干得像赶集。",
+              "literary": "{dlc.value.room.visible.critter.name}往来其间，劳作也添几分生气。"
+            },
+            "when": {
+              "dlc.room.visible_critter": true,
+              "dlc.work.active": true
+            }
+          },
+          {
+            "id": "community.topic.irritable.work.overtime",
+            "fallback": false,
+            "weight": 1,
+            "expression": {
+              "cell": "irritable",
+              "slot": "b8.topic.irritable.work.unfinished-work",
+              "kind": "topic",
+              "tune": "complain",
+              "truth": "C",
+              "requiredFacts": [
+                "dlc.work.unfinished",
+                "dlc.clock.late_cycle"
+              ],
+              "evidence": [],
+              "communicates": [],
+              "topic": "irritable"
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "周期都快完了还在干活，我想下班。"
+              }
+            ],
+            "tones": {
+              "impatient": "快收工了还在干。烦。我要下班。",
+              "slow": "都这个点了呀……还在干活……想下班……",
+              "loud": "都快收工了还在干活！我要下班！",
+              "cold": "快收工了还在干。想下班。",
+              "witty": "眼看要收工~我这手还没放下呢。",
+              "literary": "周期将尽，犹在劳作，归心已切。"
+            },
+            "when": {
+              "dlc.work.unfinished": true,
+              "dlc.clock.late_cycle": true
+            }
+          }
+        ]
+      },
+      {
+        "expression": {
+          "beat": "leisure",
+          "partition": {
+            "axis": "topic",
+            "cells": [
+              {
+                "id": "foodie",
+                "values": [
+                  "foodie"
+                ]
+              },
+              {
+                "id": "anxious",
+                "values": [
+                  "anxious"
+                ]
+              },
+              {
+                "id": "gossip",
+                "values": [
+                  "gossip"
+                ]
+              },
+              {
+                "id": "literal",
+                "values": [
+                  "literal"
+                ]
+              },
+              {
+                "id": "sentimental",
+                "values": [
+                  "sentimental"
+                ]
+              },
+              {
+                "id": "irritable",
+                "values": [
+                  "irritable"
+                ]
+              }
+            ],
+            "values": [
+              "foodie",
+              "anxious",
+              "gossip",
+              "literal",
+              "sentimental",
+              "irritable"
+            ]
+          },
+          "schema": "social-dlc-v4",
+          "situation": "topic"
+        },
+        "locale": "zh",
+        "request": "dlc/topic",
+        "candidates": [
+          {
+            "id": "community.topic.foodie.leisure.visible-food",
+            "fallback": false,
+            "weight": 1,
+            "expression": {
+              "cell": "foodie",
+              "slot": "community.topic.foodie.leisure.visible-food",
+              "kind": "topic",
+              "tune": "chat",
+              "truth": "C",
+              "requiredFacts": [
+                "dlc.room.visible_edible",
+                "dlc.value.room.visible.edible.name"
+              ],
+              "evidence": [],
+              "communicates": [],
+              "topic": "foodie",
+              "responseMeaning": "food_named"
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "那边搁着{dlc.value.room.visible.edible.name}，我歇着都惦记它。"
+              }
+            ],
+            "tones": {
+              "impatient": "那边有{dlc.value.room.visible.edible.name}。看见了。馋。",
+              "slow": "那边那份{dlc.value.room.visible.edible.name}呀……歇着也惦记……",
+              "loud": "那边有{dlc.value.room.visible.edible.name}！歇都歇不踏实了！",
+              "cold": "那边有{dlc.value.room.visible.edible.name}。想吃。",
+              "witty": "{dlc.value.room.visible.edible.name}就在那边~我这眼睛可歇不下来。",
+              "literary": "闲坐一瞥，{dlc.value.room.visible.edible.name}就在近旁，馋念顿生。"
+            },
+            "when": {
+              "dlc.room.visible_edible": true
+            }
+          },
+          {
+            "id": "community.topic.anxious.leisure.thin-air",
+            "fallback": false,
+            "weight": 1,
+            "expression": {
+              "cell": "anxious",
+              "slot": "community.topic.anxious.leisure.thin-air",
+              "kind": "topic",
+              "tune": "chat",
+              "truth": "C",
+              "requiredFacts": [
+                "dlc.cell.gas_mass_low"
+              ],
+              "evidence": [],
+              "communicates": [],
+              "topic": "anxious"
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "这儿的气太薄了，歇着都喘不踏实。"
+              }
+            ],
+            "tones": {
+              "impatient": "气太薄。歇不踏实。换个地方吧。",
+              "slow": "这儿的气呀……薄得很……喘着心慌……",
+              "loud": "这儿气这么薄！我歇着都心慌！",
+              "cold": "这儿气薄。歇不安稳。",
+              "witty": "气薄成这样~我连叹气都得省着点。",
+              "literary": "此间气息稀薄，纵是小憩也难心安。"
+            },
+            "when": {
+              "dlc.cell.gas_mass_low": true
+            }
+          },
+          {
+            "id": "community.topic.gossip.leisure.meeting",
+            "fallback": false,
+            "weight": 1,
+            "expression": {
+              "cell": "gossip",
+              "slot": "community.topic.gossip.leisure.meeting",
+              "kind": "topic",
+              "tune": "chat",
+              "truth": "C",
+              "requiredFacts": [
+                "dlc.gossip.meeting_witnessed",
+                "dlc.value.gossip.meeting.witnessed.actor",
+                "dlc.value.gossip.meeting.witnessed.paired.actor"
+              ],
+              "evidence": [
+                "dlc.gossip.meeting_witnessed"
+              ],
+              "communicates": [
+                "dlc.gossip.meeting_witnessed"
+              ],
+              "topic": "gossip"
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "跟你说，我见过{dlc.value.gossip.meeting.witnessed.actor}和{dlc.value.gossip.meeting.witnessed.paired.actor}凑在一块儿。"
+              }
+            ],
+            "tones": {
+              "impatient": "{dlc.value.gossip.meeting.witnessed.actor}和{dlc.value.gossip.meeting.witnessed.paired.actor}凑一块过。我看见的。",
+              "slow": "我见过呀……{dlc.value.gossip.meeting.witnessed.actor}和{dlc.value.gossip.meeting.witnessed.paired.actor}待在一块儿……",
+              "loud": "我亲眼见{dlc.value.gossip.meeting.witnessed.actor}和{dlc.value.gossip.meeting.witnessed.paired.actor}凑一块儿！",
+              "cold": "{dlc.value.gossip.meeting.witnessed.actor}和{dlc.value.gossip.meeting.witnessed.paired.actor}待过一块，我见过。",
+              "witty": "{dlc.value.gossip.meeting.witnessed.actor}和{dlc.value.gossip.meeting.witnessed.paired.actor}嘛~我可撞见过他俩凑一块儿。",
+              "literary": "曾见{dlc.value.gossip.meeting.witnessed.actor}与{dlc.value.gossip.meeting.witnessed.paired.actor}相伴片刻，此事我记得。"
+            },
+            "when": {
+              "dlc.gossip.meeting_witnessed": true
+            }
+          },
+          {
+            "id": "community.topic.literal.leisure.resting-plant",
+            "fallback": false,
+            "weight": 1,
+            "expression": {
+              "cell": "literal",
+              "slot": "community.topic.literal.leisure.resting-plant",
+              "kind": "topic",
+              "tune": "chat",
+              "truth": "C",
+              "requiredFacts": [
+                "dlc.room.visible_plant",
+                "dlc.value.room.visible.plant.name"
+              ],
+              "evidence": [],
+              "communicates": [],
+              "topic": "literal"
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "我歇着，这株{dlc.value.room.visible.plant.name}也在歇着吗？"
+              }
+            ],
+            "tones": {
+              "impatient": "这株{dlc.value.room.visible.plant.name}歇不歇？我歇了。你说呢？",
+              "slow": "这株{dlc.value.room.visible.plant.name}呀……它也会歇着吗……",
+              "loud": "我都歇了！这株{dlc.value.room.visible.plant.name}它歇不歇呀！",
+              "cold": "{dlc.value.room.visible.plant.name}会歇着吗。",
+              "witty": "这株{dlc.value.room.visible.plant.name}一直站着~它的休息时间排在哪？",
+              "literary": "我且小憩，不知这株{dlc.value.room.visible.plant.name}可也得闲？"
+            },
+            "when": {
+              "dlc.room.visible_plant": true
+            }
+          },
+          {
+            "id": "community.topic.sentimental.leisure.shared-work",
+            "fallback": false,
+            "weight": 1,
+            "expression": {
+              "cell": "sentimental",
+              "slot": "community.topic.sentimental.leisure.shared-work",
+              "kind": "topic",
+              "tune": "remember",
+              "truth": "C",
+              "requiredFacts": [
+                "dlc.memory.mutual_shared_work"
+              ],
+              "evidence": [
+                "dlc.memory.mutual_shared_work"
+              ],
+              "communicates": [],
+              "topic": "sentimental",
+              "responseMeaning": "shared_work"
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "歇下来，倒想起跟你一块儿干活那回。"
+              }
+            ],
+            "tones": {
+              "impatient": "歇着就想起来了：跟你一起干过活。",
+              "slow": "歇着歇着呀……想起跟你一起干活那回……",
+              "loud": "一歇下来，我就想起跟你一块儿干活！",
+              "cold": "跟你一起干过活。我记得。",
+              "witty": "一闲下来~倒想起跟你搭伙干活那回。",
+              "literary": "闲时忆起与你并肩劳作，心里一暖。"
+            },
+            "when": {
+              "dlc.memory.mutual_shared_work": true
+            }
+          },
+          {
+            "id": "community.topic.irritable.leisure.ugly-room",
+            "fallback": false,
+            "weight": 1,
+            "expression": {
+              "cell": "irritable",
+              "slot": "community.topic.irritable.leisure.ugly-room",
+              "kind": "topic",
+              "tune": "complain",
+              "truth": "C",
+              "requiredFacts": [
+                "dlc.cell.decor_negative"
+              ],
+              "evidence": [],
+              "communicates": [],
+              "topic": "irritable"
+            },
+            "turns": [
+              {
+                "speaker": "a",
+                "text": "这地方也太难看了，歇都歇不舒坦。"
+              }
+            ],
+            "tones": {
+              "impatient": "难看。歇着都碍眼。换地方。",
+              "slow": "这儿呀……也太难看了……歇着都别扭……",
+              "loud": "这儿怎么这么难看！歇都歇不舒坦！",
+              "cold": "这儿难看，歇着也烦。",
+              "witty": "歇在这么难看的地方~压力倒是涨了。",
+              "literary": "此处景致不堪入目，纵歇也难舒心。"
+            },
+            "when": {
+              "dlc.cell.decor_negative": true
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
