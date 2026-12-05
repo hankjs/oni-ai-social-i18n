@@ -43,5 +43,48 @@
       "sha256": "7e7e81db26821c00f4b1102cf9e7937c721538bbaba04755e26c9fa182be75e0",
       "requiresPacks": []
     }
-  ]
+  ],
+  "baseSnapshot": {
+    "modVersion": "0.15.0",
+    "contentVersion": "0.15.7",
+    "contractVersion": 2,
+    "packs": [
+      {
+        "id": "hank.base.en",
+        "locale": "en",
+        "path": "base-packs/current/hank.base.en.json",
+        "sha256": "d0251ddabba3fc4f9d5501f9398a01b4cc3aeb071fb022c210cd85cc0efcd694"
+      },
+      {
+        "id": "hank.base.ja",
+        "locale": "ja",
+        "path": "base-packs/current/hank.base.ja.json",
+        "sha256": "3f7cf1d490de6c499192f739f6ecfa2761fa3b1809fa9cb74917f16767f49726"
+      },
+      {
+        "id": "hank.base.ko",
+        "locale": "ko",
+        "path": "base-packs/current/hank.base.ko.json",
+        "sha256": "4cb602db861989ae6403649277daa1d2cf3daf3d7dd5f0e0ed3f594b89e7781b"
+      },
+      {
+        "id": "hank.base.ru",
+        "locale": "ru",
+        "path": "base-packs/current/hank.base.ru.json",
+        "sha256": "8ec3119123a57074bacb0b11a724d04748154e8a7b1e6cf0d656590743856b11"
+      },
+      {
+        "id": "hank.base.vi",
+        "locale": "vi",
+        "path": "base-packs/current/hank.base.vi.json",
+        "sha256": "6e23fe4d4dd0ecc2035687f65d134acf7bbc38309a5ba11ae6ff8be091a73538"
+      },
+      {
+        "id": "hank.base.zh",
+        "locale": "zh",
+        "path": "base-packs/current/hank.base.zh.json",
+        "sha256": "ca468a0df5a7a65335ab36a7561569a51c706ab9167285f5952ad6c41561dd62"
+      }
+    ]
+  }
 }
