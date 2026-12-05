@@ -7,6 +7,8 @@ reads this repository's `content-packs.json` when a player opens Online packs.
   contracts, dependencies, paths, and SHA-256 checksums.
 - `baseReleases` maps each synchronized Mod version to a base content version and six
   immutable pack files under `base-packs/<modVersion>/`. The Mod release workflow owns these files.
+- `baseSnapshot` records the latest six base packs under `base-packs/current/` for this
+  branch. Mod pushes to `main` or `release/test` update the matching i18n branch.
 - Official optional dialogue is authored under `locales/zh/dlc*`; community packs may use any of
   the six supported locales and live under `community-packs/`.
 - Players can download merged extensions without waiting for a new Mod release. See

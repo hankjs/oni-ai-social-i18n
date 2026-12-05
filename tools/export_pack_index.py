@@ -62,8 +62,27 @@ def community_items(root: Path):
         }, path
 
 
+def verify_base(root: Path, mod_version: str, release: dict, directory: str) -> None:
+    if not VERSION.fullmatch(mod_version) or not VERSION.fullmatch(release["contentVersion"]):
+        raise ValueError(f"Invalid base release version: {mod_version}")
+    rows = release["packs"]
+    if sorted(row["locale"] for row in rows) != list(LOCALES):
+        raise ValueError(f"Base release {mod_version} must have all six language packs")
+    for row in rows:
+        pack_id = "hank.base." + row["locale"]
+        path = f"{directory}/{pack_id}.json"
+        if row["id"] != pack_id or row["path"] != path:
+            raise ValueError(f"Invalid base pack path or id: {row['id']}")
+        pack = read_verified(root, path, row["sha256"])["pack"]
+        if (pack["id"], pack["packFormat"], pack["requires"]["contractVersion"]) != (
+            pack_id, 2, release["contractVersion"]
+        ):
+            raise ValueError(f"Base pack identity mismatch: {path}")
+
+
 def build(root: Path, old: dict) -> dict:
-    if old.get("schemaVersion") != 1 or set(old) != {"schemaVersion", "baseReleases", "extensionPacks"}:
+    required_fields = {"schemaVersion", "baseReleases", "extensionPacks"}
+    if old.get("schemaVersion") != 1 or set(old) - {"baseSnapshot"} != required_fields:
         raise ValueError("Invalid content-packs.json")
     entries = old["extensionPacks"]
     dependencies = {row["id"]: row["requiresPacks"] for row in entries}
@@ -73,21 +92,10 @@ def build(root: Path, old: dict) -> dict:
 
     releases = old["baseReleases"]
     for mod_version, release in releases.items():
-        if not VERSION.fullmatch(mod_version) or not VERSION.fullmatch(release["contentVersion"]):
-            raise ValueError(f"Invalid base release version: {mod_version}")
-        rows = release["packs"]
-        if sorted(row["locale"] for row in rows) != list(LOCALES):
-            raise ValueError(f"Base release {mod_version} must have all six language packs")
-        for row in rows:
-            pack_id = "hank.base." + row["locale"]
-            path = f"base-packs/{mod_version}/{pack_id}.json"
-            if row["id"] != pack_id or row["path"] != path:
-                raise ValueError(f"Invalid base pack path or id: {row['id']}")
-            pack = read_verified(root, path, row["sha256"])["pack"]
-            if (pack["id"], pack["packFormat"], pack["requires"]["contractVersion"]) != (
-                pack_id, 2, release["contractVersion"]
-            ):
-                raise ValueError(f"Base pack identity mismatch: {path}")
+        verify_base(root, mod_version, release, f"base-packs/{mod_version}")
+    snapshot = old.get("baseSnapshot")
+    if "baseSnapshot" in old:
+        verify_base(root, snapshot["modVersion"], snapshot, "base-packs/current")
 
     packs = {}
     official = read_json(root / "dist/manifest.json").get("dlcPacks", [])
@@ -144,8 +152,11 @@ def build(root: Path, old: dict) -> dict:
 
     for pack_id, entry in packs.items():
         visit(pack_id, set(), set(), entry["contractVersion"])
-    return {"schemaVersion": 1, "baseReleases": releases,
-            "extensionPacks": [packs[pack_id] for pack_id in sorted(packs)]}
+    index = {"schemaVersion": 1, "baseReleases": releases,
+             "extensionPacks": [packs[pack_id] for pack_id in sorted(packs)]}
+    if snapshot is not None:
+        index["baseSnapshot"] = snapshot
+    return index
 
 
 def main() -> int:
